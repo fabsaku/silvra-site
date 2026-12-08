@@ -38,12 +38,13 @@ section{padding:56px 0;border-top:1px solid var(--line)}
 details{border-bottom:1px solid var(--line);padding:14px 0}
 summary{cursor:pointer;font-weight:600}
 details p{color:#cfcfcf;margin:10px 0 0}
-form.signup{display:flex;gap:10px;flex-wrap:wrap}
-form.signup input{flex:1 1 220px;min-width:0;background:var(--panel);border:1px solid var(--line);color:var(--fg);border-radius:999px;padding:14px 18px;font-size:16px}
 footer{padding:36px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer a{margin-right:18px}
 article.doc{max-width:720px;padding:24px 0 72px}
 article.doc h1{font-size:34px}
 article.doc h2{font-size:20px;margin-top:34px}
 article.doc p,article.doc li{color:#d6d6d6}
-.todo{background:#2a2410;border:1px solid #5a4a14;color:#f0e2a8;border-radius:10px;padding:10px 14px;font-size:14px}
+/* Apples märke: luft runt om, minst en fjärdedel av höjden */
+.badge{display:inline-block;margin:12px 12px 12px 0;line-height:0}
+.badge img{height:48px;width:auto}
+.ig{display:inline-flex;align-items:center;gap:8px}
